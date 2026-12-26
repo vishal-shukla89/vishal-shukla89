@@ -16,6 +16,7 @@ BSc in Mathematics and Statistics. I am looking for internships in market risk, 
 
 ## Featured Projects
 * [IPL Toss Analysis](https://github.com/vishal-shukla89/ipl-toss-analysis): tested whether winning the toss helps win matches (1,218 completed matches, binomial test, p ≈ 0.29)
+* [Nifty 50 VaR Backtest](https://github.com/vishal-shukla89/stats-var-backtest-nifty50): 99% VaR tested on 1,223 unseen days, with 10 breaches against 12.2 expected
 
 ## Practice Repositories
 * [Python Data Visualization](https://github.com/vishal-shukla89/python-data-visualization-practice): distribution, categorical, matrix and regression plots with Matplotlib, Seaborn and Plotly
