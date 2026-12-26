@@ -25,4 +25,4 @@ BSc in Mathematics and Statistics. I am looking for internships in market risk, 
 * [Python Foundations](https://github.com/vishal-shukla89/Python-Foundations): core Python and object-oriented programming scripts
   
 ## Contact
-[LinkedIn](ADD-YOUR-LINKEDIN-URL) · vishalshuklay12234@gmail.com
+[LinkedIn](www.linkedin.com/in/vishalashukla) · vishalshuklay12234@gmail.com
