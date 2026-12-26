@@ -14,6 +14,9 @@ BSc in Mathematics and Statistics. I am looking for internships in market risk, 
 * IIT JAM 2026 Mathematics, AIR 1746
 * Probability for AI certificate, Stanford Engineering
 
+## Featured Projects
+* [IPL Toss Analysis](https://github.com/vishal-shukla89/ipl-toss-analysis): tested whether winning the toss helps win matches (1,218 completed matches, binomial test, p ≈ 0.29)
+
 ## Practice Repositories
 * [Python Data Visualization](https://github.com/vishal-shukla89/python-data-visualization-practice): distribution, categorical, matrix and regression plots with Matplotlib, Seaborn and Plotly
 * [NumPy Fundamentals](https://github.com/vishal-shukla89/numpy-fundamentals-practice): array indexing and broadcasting, with a Sudoku validator and student-data exercises
